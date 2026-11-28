@@ -1,4 +1,4 @@
-/* v29 2026-11-29 */
+/* v33 2026-11-29 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -100,7 +100,7 @@ body{background:#0c0d12!important}
 .kl-k,.kl-a{max-width:78%;margin-bottom:8px;padding:6px 10px}
 .kl-k::before,.kl-a::before{display:block;font-family:Oswald,sans-serif;font-size:9px;letter-spacing:.15em;margin-bottom:2px;opacity:.7}
 .kl-k{background:#4a2a22;color:#ead8c8;margin-right:auto;border-left:2px solid var(--r)}
-.kl-k::before{content:"KAMUI"}
+.kl-k::before{content:none;display:none}
 .kl-a{background:#232a3c;color:#d6dbe6;margin-left:auto;border-right:2px solid #6c7a9a}
 .kl-a::before{content:"CHARON";text-align:right}
 .kl-ed{display:flex;align-items:center;gap:8px;margin-top:14px;font-family:Oswald,sans-serif;font-size:10px;letter-spacing:.3em;color:#6f6a60}
@@ -233,8 +233,6 @@ body{background:#0c0d12!important}
 .kl .kl-tk b{font-size:12px!important;letter-spacing:.04em!important}
 .kl .kl-cm,.kl .kl-k,.kl .kl-a{font-size:11px!important;letter-spacing:.04em!important;line-height:1.7!important}
 .kl .kl-ti{font-size:20px!important;letter-spacing:.05em!important}
-.kl .kl-ti::after{content:"LOGGED BY CAPT. KAMUI";display:block;margin-top:6px;font-family:Oswald,sans-serif;font-size:9px;letter-spacing:.25em;color:var(--m);text-shadow:none}
-.kl-ed::after{content:"SIGNED ― 神威";flex:none;background:none;height:auto;font-size:10px;letter-spacing:.2em;color:var(--r);margin-left:4px}
 .kl-tk:has(>div:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
 .kl-hd{flex-wrap:wrap}
 .kl-hd::after{content:"FILED BY ／ 神威";order:3;flex-basis:100%;margin-top:6px;font-size:11px;letter-spacing:.15em;color:var(--rl)}
@@ -248,3 +246,29 @@ body{background:#0c0d12!important}
 .kl .kl-ti{font-size:18px!important}
 .kl-hd::after{font-size:10px}
 .kl-dd b{font-size:12px}
+.kl-mn .kl-k{width:fit-content;max-width:85%;padding:5px 11px;margin:0 auto 5px 0;background:rgba(74,42,34,.6);border-left:2px solid var(--r)}
+.kl-mn .kl-k+.kl-k{margin-top:-1px}
+.kl-mn .kl-ln{margin-bottom:12px}
+@keyframes klpop{0%{opacity:0;transform:translateY(6px) scale(.97)}100%{opacity:1;transform:none}}
+.kl-ot[open] .kl-mn .kl-k{animation:klpop .35s ease-out both}
+.kl-ot[open] .kl-mn .kl-k:nth-child(2){animation-delay:0.3s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(3){animation-delay:1.1s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(4){animation-delay:1.9s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(5){animation-delay:2.7s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(6){animation-delay:3.5s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(7){animation-delay:4.3s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(8){animation-delay:5.1s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(9){animation-delay:5.9s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(10){animation-delay:6.7s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(11){animation-delay:7.5s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(12){animation-delay:8.3s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(13){animation-delay:9.1s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(14){animation-delay:9.9s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(15){animation-delay:10.7s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(16){animation-delay:11.5s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(17){animation-delay:12.3s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(18){animation-delay:13.1s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(19){animation-delay:13.9s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(20){animation-delay:14.7s}
+.kl-ot[open] .kl-mn .kl-k:nth-child(21){animation-delay:15.5s}
+@media (prefers-reduced-motion:reduce){.kl-ot[open] .kl-mn .kl-k{animation:none}}
