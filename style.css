@@ -1,4 +1,4 @@
-/* v33 2026-11-29 */
+/* v34 2026-11-29 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -233,7 +233,7 @@ body{background:#0c0d12!important}
 .kl .kl-tk b{font-size:12px!important;letter-spacing:.04em!important}
 .kl .kl-cm,.kl .kl-k,.kl .kl-a{font-size:11px!important;letter-spacing:.04em!important;line-height:1.7!important}
 .kl .kl-ti{font-size:20px!important;letter-spacing:.05em!important}
-.kl-tk:has(>div:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+.kl-tk:has(>div:nth-of-type(3):last-of-type){grid-template-columns:repeat(3,minmax(0,1fr))}
 .kl-hd{flex-wrap:wrap}
 .kl-hd::after{content:"FILED BY ／ 神威";order:3;flex-basis:100%;margin-top:6px;font-size:11px;letter-spacing:.15em;color:var(--rl)}
 .kl-ti{padding-right:0}
@@ -272,3 +272,4 @@ body{background:#0c0d12!important}
 .kl-ot[open] .kl-mn .kl-k:nth-child(20){animation-delay:14.7s}
 .kl-ot[open] .kl-mn .kl-k:nth-child(21){animation-delay:15.5s}
 @media (prefers-reduced-motion:reduce){.kl-ot[open] .kl-mn .kl-k{animation:none}}
+.kl .kl-tk b i{display:block;font-style:normal;font-weight:400;font-size:9px!important;letter-spacing:0!important;line-height:1.5;color:#8a8478;margin-top:2px}
