@@ -1,4 +1,4 @@
-/* v44 2026-11-29 */
+/* v45 2026-11-29 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -341,3 +341,6 @@ body{background:#0c0d12!important}
 .kw-nv a::after{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:4px;font:400 8px/1 Oswald,sans-serif;letter-spacing:.2em;color:#6f6a60;white-space:nowrap}
 .kw-nv .kw-nf::after{content:"FILE"}
 .kw-nv .kw-nc::after{content:"COMMS"}
+.kc-nt{margin:-4px 0 12px;padding-left:10px;border-left:2px solid var(--r);font-size:11px!important;letter-spacing:.06em!important;line-height:1.7!important;color:#c9bfa9}
+.kc-nt span{display:block}
+.kc-nt small{display:block;font-family:Oswald,sans-serif;font-size:8px!important;letter-spacing:.25em!important;color:#8b8577;line-height:1.6}
