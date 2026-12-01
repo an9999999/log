@@ -1,4 +1,4 @@
-/* v51 2026-12-02 */
+/* v53 2026-12-02 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -430,3 +430,6 @@ body.page-gate{background:#0c0d12!important}
 
 /* v51: トグル内の文字を本文と同じ11pxに */
 .kl-cb p,.kl-cz .kl-cb p{font-size:11px!important;line-height:2!important;letter-spacing:.06em!important}
+/* v53: トグル内の文字サイズを確実に本文と揃える */
+html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.kl .kl-cz .kl-cb p,.kl details.kl-cz .kl-cb p{font-size:11px!important;line-height:2!important;letter-spacing:.06em!important}
