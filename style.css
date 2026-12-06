@@ -1,4 +1,4 @@
-/* v63 2026-12-06 */
+/* v65 2026-12-06 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -558,11 +558,11 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kr-sg{display:flex;align-items:flex-end;gap:2px;height:10px}.kr-sg i{width:3px;background:#2a2622}
 .kr-sg i:nth-child(1){height:3px}.kr-sg i:nth-child(2){height:5px}.kr-sg i:nth-child(3){height:7px}.kr-sg i:nth-child(4){height:8.5px}.kr-sg i:nth-child(5){height:10px}
 .kr:has(.kr-t:target) .kr-sg i{background:#e0a565}.kr:has(.kr-t:target) .kr-sg i:nth-child(5){animation:kxsgf 5s steps(1) 1.5s infinite}
-.kr-lcd{position:relative;height:64px;box-sizing:border-box;background:#100d09;border:1px solid #2a2622;box-shadow:inset 0 0 0 2px #100d09,inset 0 0 0 3px #1f1c19}
+.kr-lcd{position:relative;height:56px;box-sizing:border-box;background:#100d09;border:1px solid #2a2622;box-shadow:inset 0 0 0 2px #100d09,inset 0 0 0 3px #1f1c19}
 .kr-lcd::before{content:"SELECT CHANNEL";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"DotGothic16",Oswald,sans-serif;font-size:14px;letter-spacing:.25em;color:#5a4630;-webkit-mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px;mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px}
 .kr:has(.kr-t:target) .kr-lcd::before{content:none}
 .kr-lcd>div{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:0 14px;animation:kcon .5s steps(4) both}
-.kr-lcd i{display:block;font-style:normal;font-family:"DotGothic16",Oswald,sans-serif;font-weight:700;font-size:22px!important;letter-spacing:.1em!important;line-height:26px;color:#f0b878;-webkit-mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px;mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px}
+.kr-lcd i{display:block;font-style:normal;font-family:"DotGothic16",Oswald,sans-serif;font-weight:700;font-size:16px!important;letter-spacing:.1em!important;line-height:20px;color:#f0b878;-webkit-mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px;mask:radial-gradient(circle,#000 .8px,transparent 1.05px) 0 0/2px 2px}
 .kr-lcd b{display:block;font-family:"DotGothic16",'Zen Kaku Gothic New',sans-serif;font-weight:400;font-size:12px!important;letter-spacing:.04em!important;line-height:18px;color:#e0a565;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .kr-sc{position:relative;height:16px;margin:12px 4px 0;border-bottom:1px solid #3a3430;background:repeating-linear-gradient(90deg,#3a3430 0 1px,transparent 1px 8px)}
 .kr-sc i{position:absolute;top:-3px;left:1%;width:2px;height:20px;background:#e05a3a;transition:left .6s cubic-bezier(.3,.7,.3,1)}
@@ -617,7 +617,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 /* v63: 私信を1通ずつ別投稿にする（一覧はリンク、個別ページは受信済み表示） */
 .kr-lcd.ix::before{content:none}
 .kr-lcd>div.kr-ix{display:flex}
-.kr-lcd>div.kr-ix i{font-size:22px!important}
+.kr-lcd>div.kr-ix i{font-size:16px!important}
 .kr-lcd>div.kr-ix b{color:#8a6a40}
 .kr.on .kr-rx{color:#e0a565}
 .kr.on .kr-rx::before{background:#e05a3a;animation:kxbl 1s steps(2) infinite}
@@ -632,3 +632,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @keyframes kvn{from{left:4%}to{left:50%}}
 @keyframes kvk{from{transform:rotate(-150deg)}to{transform:rotate(-15deg)}}
 @media (prefers-reduced-motion:reduce){.kr.on .kr-sc i,.kr.on .kr-kb i,.kr.on .kr-spk::after{animation:none}}
+/* v64: 私信の段落が増えても順に出る */
+.km-lg p:nth-of-type(4){animation-delay:2.7s,5.5s;animation-duration:.6s,7s}
+.km-lg p:nth-of-type(5){animation-delay:3.3s,6s;animation-duration:.6s,10s}
+.km-lg p:nth-of-type(6){animation-delay:3.9s,6.5s;animation-duration:.6s,8.5s}
