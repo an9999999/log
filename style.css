@@ -1,4 +1,4 @@
-/* v66 2026-12-06 */
+/* v67 2026-12-06 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -645,3 +645,7 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kv[open] summary{border-color:#c98a4a;background:#2e2114}
 .kv[open] summary::after{content:"CLOSE ▴"}
 .kv .km-lg{margin-top:8px}
+/* v67: 本文が開けると分かるように */
+.kv:not([open]) summary{border-color:#5f6a8f}
+.kv:not([open]) summary span::after{content:" ／ TAP TO OPEN";font-size:9px;letter-spacing:.15em;color:#7f8bb0}
+.kv:not([open]) summary::after{color:#aab4d8;border-color:#7f8bb0;animation:kxbl 1.4s steps(2) infinite}
