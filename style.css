@@ -1,4 +1,4 @@
-/* v62 2026-12-06 */
+/* v63 2026-12-06 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -614,3 +614,21 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kr:has(#kr11:target) .kr-sc i{left:88%}.kr:has(#kr11:target) .kr-kb i{transform:rotate(98deg)}
 .kr:has(#kr12:target) .kr-sc i{left:96%}.kr:has(#kr12:target) .kr-kb i{transform:rotate(120deg)}
 @media (prefers-reduced-motion:reduce){.kr-rx::before,.kr-sg i,.kr-lcd>div{animation:none!important}}
+/* v63: 私信を1通ずつ別投稿にする（一覧はリンク、個別ページは受信済み表示） */
+.kr-lcd.ix::before{content:none}
+.kr-lcd>div.kr-ix{display:flex}
+.kr-lcd>div.kr-ix i{font-size:22px!important}
+.kr-lcd>div.kr-ix b{color:#8a6a40}
+.kr.on .kr-rx{color:#e0a565}
+.kr.on .kr-rx::before{background:#e05a3a;animation:kxbl 1s steps(2) infinite}
+.kr.on .kr-sg i{background:#e0a565}
+.kr.on .kr-sg i:nth-child(5){animation:kxsgf 5s steps(1) 1.5s infinite}
+.kr.on .kr-lcd::before{content:none}
+.kr.on .kr-lcd>div{display:flex}
+.kr.on .kr-spk::after{content:"1420.4 MHz";color:#e0a565;animation:kcon .5s steps(4) .8s both}
+.kr.on .kr-sc i{left:50%;animation:kvn 1.6s cubic-bezier(.3,.7,.3,1) both}
+.kr.on .kr-kb i{transform:rotate(-15deg);animation:kvk 1.6s cubic-bezier(.3,.7,.3,1) both}
+.kr.on .km-lg{display:block}
+@keyframes kvn{from{left:4%}to{left:50%}}
+@keyframes kvk{from{transform:rotate(-150deg)}to{transform:rotate(-15deg)}}
+@media (prefers-reduced-motion:reduce){.kr.on .kr-sc i,.kr.on .kr-kb i,.kr.on .kr-spk::after{animation:none}}
