@@ -1,4 +1,4 @@
-/* v79 2026-12-21 */
+/* v81 2026-12-21 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -678,22 +678,47 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kl-bk::before,.kl-ba::before{content:"";position:absolute;top:6px;width:1em;height:1em;font-size:2px!important;opacity:.8}
 .kl-bk::before{left:8px;box-shadow:1em 0em 0 #ee8f78,1em 1em 0 #ee8f78,1em 2em 0 #ee8f78,1em 3em 0 #ee8f78,5em 0em 0 #ee8f78,5em 1em 0 #ee8f78,5em 2em 0 #ee8f78,5em 3em 0 #ee8f78,1em 4em 0 #ee8f78,2em 4em 0 #ee8f78,3em 4em 0 #ee8f78,4em 4em 0 #ee8f78,5em 4em 0 #ee8f78,1em 5em 0 #ee8f78,3em 5em 0 #ee8f78,5em 5em 0 #ee8f78,1em 6em 0 #ee8f78,2em 6em 0 #ee8f78,3em 6em 0 #ee8f78,4em 6em 0 #ee8f78,5em 6em 0 #ee8f78,2em 7em 0 #ee8f78,3em 7em 0 #ee8f78,4em 7em 0 #ee8f78}
 .kl-ba::before{left:calc(100% - 20px);box-shadow:1em 0em 0 #b9b58f,1em 1em 0 #b9b58f,1em 2em 0 #b9b58f,1em 3em 0 #b9b58f,5em 2em 0 #b9b58f,5em 3em 0 #b9b58f,1em 4em 0 #b9b58f,2em 4em 0 #b9b58f,3em 4em 0 #b9b58f,4em 4em 0 #b9b58f,5em 4em 0 #b9b58f,1em 5em 0 #b9b58f,3em 5em 0 #b9b58f,5em 5em 0 #b9b58f,1em 6em 0 #b9b58f,2em 6em 0 #b9b58f,3em 6em 0 #b9b58f,4em 6em 0 #b9b58f,5em 6em 0 #b9b58f,2em 7em 0 #b9b58f,3em 7em 0 #b9b58f,4em 7em 0 #b9b58f}
-.kl-bk+.kl-bk::before,.kl-ba+.kl-ba::before{visibility:hidden}
-.kl-bk+.kl-ba,.kl-ba+.kl-bk{margin-top:10px}
-.kl-dl>*{animation:klpop .4s ease-out both}
-.kl-dl>:nth-child(2){animation-delay:0.6s}
-.kl-dl>:nth-child(3){animation-delay:1.2s}
-.kl-dl>:nth-child(4){animation-delay:1.8s}
-.kl-dl>:nth-child(5){animation-delay:2.4s}
-.kl-dl>:nth-child(6){animation-delay:3.0s}
-.kl-dl>:nth-child(7){animation-delay:3.6s}
-.kl-dl>:nth-child(8){animation-delay:4.2s}
-.kl-dl>:nth-child(9){animation-delay:4.8s}
-.kl-dl>:nth-child(10){animation-delay:5.4s}
-.kl-dl>:nth-child(11){animation-delay:6.0s}
-.kl-dl>:nth-child(12){animation-delay:6.6s}
-.kl-dl>:nth-child(13){animation-delay:7.2s}
-.kl-dl>:nth-child(14){animation-delay:7.8s}
-.kl-dl>:nth-child(15){animation-delay:8.4s}
-.kl-dl>:nth-child(16){animation-delay:9.0s}
-@media(prefers-reduced-motion:reduce){.kl-dl>*{animation:none}}
+.kl-bk::before,.kl-ba::before{display:none}
+.kl-dt+.kl-bk::before,.kl-dt+br+.kl-bk::before,.kl-bk+.kl-ba::before,.kl-bk+br+.kl-ba::before{display:block}
+.kl-bk+.kl-ba,.kl-bk+br+.kl-ba{margin-top:10px}
+.kl-ot[open] .kl-dl>*{animation:klpop .4s ease-out both}
+.kl-ot[open] .kl-dl>:nth-child(2){animation-delay:0.2s}
+.kl-ot[open] .kl-dl>:nth-child(3){animation-delay:0.4s}
+.kl-ot[open] .kl-dl>:nth-child(4){animation-delay:0.6s}
+.kl-ot[open] .kl-dl>:nth-child(5){animation-delay:0.8s}
+.kl-ot[open] .kl-dl>:nth-child(6){animation-delay:1.0s}
+.kl-ot[open] .kl-dl>:nth-child(7){animation-delay:1.2s}
+.kl-ot[open] .kl-dl>:nth-child(8){animation-delay:1.4s}
+.kl-ot[open] .kl-dl>:nth-child(9){animation-delay:1.6s}
+.kl-ot[open] .kl-dl>:nth-child(10){animation-delay:1.8s}
+.kl-ot[open] .kl-dl>:nth-child(11){animation-delay:2.0s}
+.kl-ot[open] .kl-dl>:nth-child(12){animation-delay:2.2s}
+.kl-ot[open] .kl-dl>:nth-child(13){animation-delay:2.4s}
+.kl-ot[open] .kl-dl>:nth-child(14){animation-delay:2.6s}
+.kl-ot[open] .kl-dl>:nth-child(15){animation-delay:2.8s}
+.kl-ot[open] .kl-dl>:nth-child(16){animation-delay:3.0s}
+.kl-ot[open] .kl-dl>:nth-child(17){animation-delay:3.2s}
+.kl-ot[open] .kl-dl>:nth-child(18){animation-delay:3.4s}
+.kl-ot[open] .kl-dl>:nth-child(19){animation-delay:3.6s}
+.kl-ot[open] .kl-dl>:nth-child(20){animation-delay:3.8s}
+.kl-ot[open] .kl-dl>:nth-child(21){animation-delay:4.0s}
+.kl-ot[open] .kl-dl>:nth-child(22){animation-delay:4.2s}
+.kl-ot[open] .kl-dl>:nth-child(23){animation-delay:4.4s}
+.kl-ot[open] .kl-dl>:nth-child(24){animation-delay:4.6s}
+.kl-ot[open] .kl-dl>:nth-child(25){animation-delay:4.8s}
+.kl-ot[open] .kl-dl>:nth-child(26){animation-delay:5.0s}
+.kl-ot[open] .kl-dl>:nth-child(27){animation-delay:5.2s}
+.kl-ot[open] .kl-dl>:nth-child(28){animation-delay:5.4s}
+.kl-ot[open] .kl-dl>:nth-child(29){animation-delay:5.6s}
+.kl-ot[open] .kl-dl>:nth-child(30){animation-delay:5.8s}
+.kl-ot[open] .kl-dl>:nth-child(31){animation-delay:6.0s}
+.kl-ot[open] .kl-dl>:nth-child(32){animation-delay:6.2s}
+.kl-ot[open] .kl-dl>:nth-child(33){animation-delay:6.4s}
+.kl-ot[open] .kl-dl>:nth-child(34){animation-delay:6.6s}
+.kl-ot[open] .kl-dl>:nth-child(35){animation-delay:6.8s}
+.kl-ot[open] .kl-dl>:nth-child(36){animation-delay:7.0s}
+.kl-ot[open] .kl-dl>:nth-child(37){animation-delay:7.2s}
+.kl-ot[open] .kl-dl>:nth-child(38){animation-delay:7.4s}
+.kl-ot[open] .kl-dl>:nth-child(39){animation-delay:7.6s}
+.kl-ot[open] .kl-dl>:nth-child(40){animation-delay:7.8s}
+@media(prefers-reduced-motion:reduce){.kl-ot[open] .kl-dl>*{animation:none}}
