@@ -1,4 +1,4 @@
-/* v86 2026-12-21 */
+/* v87 2026-12-23 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -710,4 +710,12 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kl-ot[open] .kl-dl.kl-s>div:nth-of-type(10){animation-delay:13.9s}
 .kl-ot[open] .kl-dl.kl-s>div:nth-of-type(11){animation-delay:15.5s}
 .kl-ot[open] .kl-dl.kl-s>div:nth-of-type(12){animation-delay:17.1s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(13){animation-delay:18.7s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(14){animation-delay:20.3s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(15){animation-delay:21.9s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(16){animation-delay:23.5s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(17){animation-delay:25.1s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(18){animation-delay:26.7s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(19){animation-delay:28.3s}
+.kl-ot[open] .kl-dl.kl-s>div:nth-of-type(20){animation-delay:29.9s}
 @media(prefers-reduced-motion:reduce){.kl-ot[open] .kl-dl>div{animation:none}}
