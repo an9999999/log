@@ -1,4 +1,4 @@
-/* v87 2026-12-23 */
+/* v90 2026-12-23 */
 body{background:#0c0d12!important}
 .kw,.kl{--r:#a2614a;--rl:#e2b89c;--c:#d9d1c1;--cd:#c9bfa9;--m:#8b8577;--ln:#3a3833;font-family:'Zen Kaku Gothic New',sans-serif;color:var(--c);box-sizing:border-box}
 .kw summary,.kl summary{list-style:none;cursor:pointer}
@@ -667,6 +667,8 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .anniv-today .anniv-label::before{content:"TODAY / RENDEZVOUS";color:#c46a52}
 .anniv-today .anniv-days b{color:#f0b878}
 .kl-dl{margin:16px 0;padding:10px 12px 12px;background:#0b0c10 repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);border:1px solid #2e3346}
+.kl-bd p.kl-ps{margin:18px 0 0;padding:9px 0 0;border-top:1px dashed #2e3346;font-size:11px!important;line-height:1.9!important;letter-spacing:.05em!important;color:#7d8296!important}
+.kl-bd p.kl-ps::before{content:"NOTE ／ 余談";display:block;margin:0 0 3px;font:400 9px/1.4 Oswald,sans-serif;letter-spacing:.25em;color:#a2614a}
 .kl-ot>.kl-dl{margin:0;border:0;background-color:#0f111a;padding:14px 12px 16px}
 .kl-dt{display:flex;align-items:center;gap:8px;margin:0 0 8px;font:400 9px/1 Oswald,sans-serif;letter-spacing:.3em;color:#7f8bb0}
 .kl-dt::before{content:"";width:5px;height:5px;border-radius:50%;background:#e05a3a}
