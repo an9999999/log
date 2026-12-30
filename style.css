@@ -971,3 +971,5 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 .kl-gt .kl-wd:not([open]) .kl-wa .lb::after{content:"　▶ TAP";color:#6f8378;animation:none}
 .kl-gt .kl-wd[open] .kl-wa .lb::after{content:"　▼ TAP";color:#6f8378}
+
+.kl-gt .kl-pe>span{font-size:11px;line-height:2;letter-spacing:.06em}
