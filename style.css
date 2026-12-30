@@ -973,3 +973,9 @@ html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .kl-gt .kl-wd[open] .kl-wa .lb::after{content:"　▼ TAP";color:#6f8378}
 
 .kl-gt .kl-pe>span{font-size:11px;line-height:2;letter-spacing:.06em}
+
+.kl-gt .kl-sb::before{content:"";display:inline-block;width:0;height:0;margin-right:10px;border-left:7px solid #d8bd86;border-top:4px solid transparent;border-bottom:4px solid transparent;vertical-align:-1px}
+.kl-gt .kl-wd .kl-wa .lb::after,.kl-gt .kl-wd:not([open]) .kl-wa .lb::after,.kl-gt .kl-wd[open] .kl-wa .lb::after{content:none;display:none}
+.kl-gt .kl-wa .lb .kl-tp{margin-left:14px;color:#6f8378}
+.kl-gt .kl-wa .lb .kl-tp::before{content:"";display:inline-block;width:0;height:0;margin-right:7px;border-left:6px solid #6f8378;border-top:4px solid transparent;border-bottom:4px solid transparent;vertical-align:-1px}
+.kl-gt .kl-wd[open] .kl-wa .lb .kl-tp::before{border-left:4px solid transparent;border-right:4px solid transparent;border-top:6px solid #6f8378;border-bottom:0;margin-right:7px;vertical-align:0}
